@@ -58,31 +58,31 @@ ok   Lifeguard surf reports
 FAIL Hawaii Mesonet (windward stations): network error: <urlopen error _ssl.c:994: The handshake operation timed out>
 ...  Penguin Bank check
 ...  Surf check (No Can Tells, Manana)
-  surf Tue Dec 8  nct: no  manana: no
   surf Wed Dec 9  nct: no  manana: no
   surf Thu Dec 10  nct: no  manana: no
   surf Fri Dec 11  nct: no  manana: no
   surf Sat Dec 12  nct: no  manana: no
-  surf Sun Dec 13  nct: no  manana: no
+  surf Sun Dec 13  nct: maybe  manana: no
   surf Mon Dec 14  nct: no  manana: no
+  surf Tue Dec 15  nct: no  manana: maybe
 
 Day-by-day (trip window 6:00-14:00 HST):
-  Tue Dec 8   0.0  Stay home East to MM & T       wind 28–30 mph, waves 16.4–16.9 ft @ 18 s
-  Wed Dec 9   0.0  Stay home East to MM & T       wind 27–28 mph, waves 13.0–14.0 ft @ 15–16 s
-  Thu Dec 10  0.0  Stay home East to MM & T       wind 28–29 mph, waves 11.5–12.1 ft @ 10 s
-  Fri Dec 11  0.0  Stay home East to MM & T       wind 24–26 mph, waves 10.6–10.8 ft @ 10 s
-  Sat Dec 12  0.0  Stay home East to MM & T       wind 25–26 mph, waves 9.4–9.9 ft @ 10–11 s
-  Sun Dec 13  0.0  Stay home East to MM & T       wind 24–25 mph, waves 9.4–9.5 ft @ 10 s
-  Mon Dec 14  0.0  Stay home East to MM & T       wind 22–25 mph, waves 7.0–8.5 ft @ 9–10 s
+  Wed Dec 9   0.0  Stay home East to MM & T       wind 30–31 mph, waves 12.9–13.8 ft @ 15–16 s
+  Thu Dec 10  0.0  Stay home East to MM & T       wind 27–28 mph, waves 11.5–12.5 ft @ 10 s
+  Fri Dec 11  0.0  Stay home East to MM & T       wind 24–25 mph, waves 10.5–11.0 ft @ 10 s
+  Sat Dec 12  0.0  Stay home East to MM & T       wind 23–25 mph, waves 10.5–10.9 ft @ 10 s
+  Sun Dec 13  0.0  Stay home East to MM & T       wind 23–24 mph, waves 9.5–9.9 ft @ 10 s
+  Mon Dec 14  0.0  Stay home East to MM & T       wind 23–24 mph, waves 9.4–10.2 ft @ 10–15 s
+  Tue Dec 15  0.0  Stay home East to MM & T       wind 23–25 mph, waves 7.7–9.3 ft @ 6–13 s
 
 Penguin Bank check:
-  Tue Dec 8  no: wind 25 kt at Kaiwi mid-channel 10 AM; channel average 20.2 kt; models differ by 5 kt; wind chop 8.3 ft; waves 11.5 ft; period down to 8 s; NWS Kaiwi 30 kt; Small Craft Advisory
-  Wed Dec 9  no: wind 27 kt at Kaiwi mid-channel 6 AM; channel average 20.2 kt; models differ by 4 kt; wind chop 7.6 ft; waves 10.2 ft; period down to 7 s; NWS Kaiwi 25 kt; Small Craft Advisory
-  Thu Dec 10  no: wind 27 kt at Kaiwi mid-channel 5 AM; channel average 21.0 kt; models differ by 5 kt; wind chop 8.3 ft; waves 9.3 ft; period down to 7 s; NWS Kaiwi 25 kt
-  Fri Dec 11  no: wind 22 kt at Kaiwi mid-channel 5 AM; channel average 17.5 kt; models differ by 5 kt; wind chop 5.3 ft; waves 7.2 ft; period down to 7 s; NWS Kaiwi 25 kt
-  Sat Dec 12  no: wind 22 kt at Kaiwi mid-channel 9 AM; channel average 17.3 kt; models differ by 6 kt; wind chop 6.0 ft; waves 6.8 ft; period down to 7 s; NWS Kaiwi 25 kt
-  Sun Dec 13  no: wind 20 kt at Kaiwi mid-channel 2 PM; channel average 15.2 kt; models differ by 8 kt; wind chop 4.7 ft; waves 6.2 ft; period down to 7 s
-  Mon Dec 14  no: wind 19 kt at Kaiwi mid-channel 5 AM; channel average 15.1 kt; models differ by 10 kt; wind chop 5.7 ft; waves 6.8 ft; period down to 7 s
+  Wed Dec 9  no: wind 25 kt at Kaiwi mid-channel 5 AM; channel average 19.6 kt; wind chop 7.7 ft; waves 10.0 ft; period down to 7 s; NWS Kaiwi 30 kt
+  Thu Dec 10  no: wind 27 kt at Kaiwi mid-channel 5 AM; channel average 20.6 kt; models differ by 4 kt; wind chop 7.7 ft; waves 9.1 ft; period down to 7 s; NWS Kaiwi 25 kt
+  Fri Dec 11  no: wind 23 kt at Kaiwi mid-channel 6 AM; channel average 17.6 kt; models differ by 4 kt; wind chop 5.4 ft; waves 7.2 ft; period down to 7 s; NWS Kaiwi 25 kt
+  Sat Dec 12  no: wind 18 kt at Kaiwi mid-channel 5 AM; channel average 14.8 kt; models differ by 7 kt; wind chop 5.2 ft; waves 6.6 ft; period down to 7 s; NWS Kaiwi 25 kt
+  Sun Dec 13  no: wind 18 kt at Kaiwi mid-channel 2 PM; channel average 13.8 kt; models differ by 8 kt; wind chop 5.1 ft; waves 6.4 ft; period down to 7 s; NWS Kaiwi 25 kt
+  Mon Dec 14  no: wind 22 kt at Kaiwi mid-channel 2 PM; channel average 15.9 kt; models differ by 8 kt; wind chop 5.4 ft; waves 6.0 ft; period down to 6 s
+  Tue Dec 15  no: wind 23 kt at Kaiwi mid-channel 10 AM; channel average 18.2 kt; models differ by 8 kt; wind chop 6.6 ft; waves 7.8 ft; period down to 7 s
 
 Wrote /home/runner/work/go-score/go-score/site/index.html
 push sent (200)
