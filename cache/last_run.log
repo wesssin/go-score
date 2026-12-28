@@ -7,33 +7,42 @@ ok   NOAA GFS-Wave via Open-Meteo (backup for PacIOOS WW3)
 ...  NWS wind forecast @ Bay mouth
 ok   NWS wind forecast @ Bay mouth
 ...  WW3 waves + chop @ Bay mouth
-ok   WW3 waves + chop @ Bay mouth
+FAIL WW3 waves + chop @ Bay mouth: network error: timed out
+     using saved WW3 waves + chop from 4 h ago
 ...  SWAN waves @ Bay mouth
-ok   SWAN waves @ Bay mouth
+FAIL SWAN waves @ Bay mouth: network error: timed out
+     using saved SWAN waves from 4 h ago
 ...  NWS wind forecast @ U FAD
 ok   NWS wind forecast @ U FAD
 ...  WW3 waves + chop @ U FAD
-ok   WW3 waves + chop @ U FAD
+FAIL WW3 waves + chop @ U FAD: network error: timed out
+     using saved WW3 waves + chop from 4 h ago
 ...  SWAN waves @ U FAD
-ok   SWAN waves @ U FAD
+FAIL SWAN waves @ U FAD: skipped: PacIOOS did not answer earlier this run
+     using saved SWAN waves from 4 h ago
 ...  NWS wind forecast @ MM FAD
 ok   NWS wind forecast @ MM FAD
 ...  WW3 waves + chop @ MM FAD
-ok   WW3 waves + chop @ MM FAD
+FAIL WW3 waves + chop @ MM FAD: skipped: PacIOOS did not answer earlier this run
+     using saved WW3 waves + chop from 4 h ago
 ...  NWS wind forecast @ T FAD
 ok   NWS wind forecast @ T FAD
 ...  WW3 waves + chop @ T FAD
-ok   WW3 waves + chop @ T FAD
+FAIL WW3 waves + chop @ T FAD: skipped: PacIOOS did not answer earlier this run
+     using saved WW3 waves + chop from 4 h ago
 ...  NWS wind forecast @ LL FAD
 ok   NWS wind forecast @ LL FAD
 ...  WW3 waves + chop @ LL FAD
-ok   WW3 waves + chop @ LL FAD
+FAIL WW3 waves + chop @ LL FAD: skipped: PacIOOS did not answer earlier this run
+     using saved WW3 waves + chop from 4 h ago
 ...  SWAN waves @ LL FAD
-ok   SWAN waves @ LL FAD
+FAIL SWAN waves @ LL FAD: skipped: PacIOOS did not answer earlier this run
+     using saved SWAN waves from 4 h ago
 ...  NWS wind forecast @ X FAD
 ok   NWS wind forecast @ X FAD
 ...  WW3 waves + chop @ X FAD
-ok   WW3 waves + chop @ X FAD
+FAIL WW3 waves + chop @ X FAD: skipped: PacIOOS did not answer earlier this run
+     using saved WW3 waves + chop from 4 h ago
 ...  NWS Oahu Windward Waters forecast
 ok   NWS Oahu Windward Waters forecast
 ...  buoy 51202 Mokapu (your buoy)
@@ -55,37 +64,34 @@ ok   Coconut Island wind (NOAA Mokuoloe MOKH1)
 ...  Lifeguard surf reports
 ok   Lifeguard surf reports
 ...  Hawaii Mesonet (windward stations)
-ok   Hawaii Mesonet (windward stations)
-     mesonet 0533 Maunawili Palawai      7 kt from N  vars=WD_1_StdCS,WD_1_StdY,WDrs_1_Avg,WDuv_1_Avg,WS_1_Avg,WS_1_Max,WS_1_Min,WSrs_1_Avg
-     mesonet 0541 Kaaawa Makai           8 kt from NNE  vars=WD_1_StdCS,WD_1_StdY,WDrs_1_Avg,WDuv_1_Avg,WS_1_Avg,WS_1_Max,WS_1_Min,WSrs_1_Avg
-     mesonet 0552 Laie                   7 kt from ENE  vars=WD_1_StdCS,WD_1_StdY,WDrs_1_Avg,WDuv_1_Avg,WS_1_Avg,WS_1_Max,WS_1_Min,WSrs_1_Avg
+FAIL Hawaii Mesonet (windward stations): network error: <urlopen error timed out>
 ...  Penguin Bank check
 ...  Surf check (No Can Tells, Manana)
-  surf Sun Dec 27  nct: no  manana: maybe
   surf Mon Dec 28  nct: no  manana: maybe
-  surf Tue Dec 29  nct: no  manana: look
+  surf Tue Dec 29  nct: no  manana: no
   surf Wed Dec 30  nct: no  manana: no
-  surf Thu Dec 31  nct: no  manana: maybe
-  surf Fri Jan 1  nct: no  manana: look
-  surf Sat Jan 2  nct: no  manana: look
+  surf Thu Dec 31  nct: no  manana: no
+  surf Fri Jan 1  nct: no  manana: no
+  surf Sat Jan 2  nct: no  manana: no
+  surf Sun Jan 3  nct: maybe  manana: no
 
 Day-by-day (trip window 6:00-14:00 HST):
-  Sun Dec 27  0.0  Stay home East to MM & T       wind 24–25 mph, waves 10.9–12.0 ft @ 14 s
-  Mon Dec 28  0.0  Stay home East to MM & T       wind 20–22 mph, waves 13.6–14.6 ft @ 17–18 s
-  Tue Dec 29  0.0  Stay home East to MM & T       wind 20–22 mph, waves 9.7–10.6 ft @ 14 s
-  Wed Dec 30  0.0  Stay home East to MM & T       wind 22–23 mph, waves 9.8–10.1 ft @ 17–19 s
-  Thu Dec 31  0.0  Stay home East to MM & T       wind 26–27 mph, waves 12.6–13.6 ft @ 17–18 s
-  Fri Jan 1   0.0  Stay home East to MM & T       wind 23–24 mph, waves 10.2–11.8 ft @ 14–15 s
-  Sat Jan 2   0.0  Stay home East to MM & T       wind 18–19 mph, waves 6.4–8.5 ft @ 12 s
+  Mon Dec 28  0.0  Stay home East to MM & T       wind 21–22 mph, waves 13.6–14.6 ft @ 17–18 s
+  Tue Dec 29  0.0  Stay home East to MM & T       wind 20–22 mph, waves 9.6–10.6 ft @ 14 s
+  Wed Dec 30  0.0  Stay home East to MM & T       wind 22–23 mph, waves 9.2–9.5 ft @ 17–19 s
+  Thu Dec 31  0.0  Stay home East to MM & T       wind 26–28 mph, waves 11.0–11.8 ft @ 17–18 s
+  Fri Jan 1   0.0  Stay home East to MM & T       wind 21–23 mph, waves 9.7–10.6 ft @ 14–15 s
+  Sat Jan 2   0.0  Stay home East to MM & T       wind 17–19 mph, waves 7.4–7.9 ft @ 12 s
+  Sun Jan 3   0.0  Stay home East to MM & T       wind 17–20 mph, waves 8.2–11.3 ft @ 15–18 s
 
 Penguin Bank check:
-  Sun Dec 27  no: wind 25 kt at Bank N ledge 12 PM; channel average 21.2 kt; models differ by 5 kt; wind chop 6.7 ft; waves 8.4 ft; period down to 6 s; NWS Kaiwi 25 kt; Small Craft Advisory
-  Mon Dec 28  no: wind 23 kt at Kaiwi mid-channel 7 AM; channel average 16.8 kt; models differ by 4 kt; wind chop 5.2 ft; waves 8.3 ft; period down to 7 s; NWS Kaiwi 20 kt; Small Craft Advisory
-  Tue Dec 29  no: wind 22 kt at Kaiwi mid-channel 5 AM; channel average 16.9 kt; wind chop 4.8 ft; waves 6.8 ft; period down to 6 s; NWS Kaiwi 20 kt; Small Craft Advisory
-  Wed Dec 30  no: wind 23 kt at Kaiwi mid-channel 2 PM; channel average 17.1 kt; wind chop 5.9 ft; waves 7.0 ft; period down to 6 s; NWS Kaiwi 25 kt
-  Thu Dec 31  no: wind 26 kt at Kaiwi mid-channel 7 AM; channel average 19.6 kt; wind chop 7.1 ft; waves 9.4 ft; period down to 6 s; NWS Kaiwi 25 kt
-  Fri Jan 1  no: wind 17 kt at Kaiwi mid-channel 5 AM; channel average 13.0 kt; models differ by 6 kt; wind chop 4.6 ft; waves 7.3 ft; period down to 6 s
-  Sat Jan 2  no: wind 19 kt at Kaiwi mid-channel 2 PM; channel average 14.9 kt; models differ by 5 kt; wind chop 3.1 ft; period down to 6 s
+  Mon Dec 28  no: wind 22 kt at Kaiwi mid-channel 5 AM; channel average 16.8 kt; wind chop 5.1 ft; waves 8.9 ft; period down to 7 s; NWS Kaiwi 20 kt; Small Craft Advisory
+  Tue Dec 29  no: wind 22 kt at Kaiwi mid-channel 5 AM; channel average 16.7 kt; models differ by 4 kt; wind chop 5.3 ft; waves 8.3 ft; period down to 7 s; NWS Kaiwi 20 kt; Small Craft Advisory
+  Wed Dec 30  no: wind 22 kt at Kaiwi mid-channel 2 PM; channel average 16.0 kt; wind chop 5.2 ft; waves 7.0 ft; period down to 6 s; NWS Kaiwi 20 kt
+  Thu Dec 31  no: wind 25 kt at Kaiwi mid-channel 2 PM; channel average 19.3 kt; models differ by 5 kt; wind chop 7.7 ft; waves 10.2 ft; period down to 7 s; NWS Kaiwi 25 kt
+  Fri Jan 1  no: wind 22 kt at Kaiwi mid-channel 9 AM; channel average 16.1 kt; models differ by 9 kt; wind chop 7.3 ft; waves 9.8 ft; period down to 7 s; NWS Kaiwi 20 kt
+  Sat Jan 2  no: wind 16 kt at Kaiwi mid-channel 2 PM; channel average 13.1 kt; models differ by 8 kt; wind chop 5.9 ft; waves 8.8 ft; period down to 7 s
+  Sun Jan 3  no: wind 20 kt at Kaiwi mid-channel 5 AM; channel average 13.8 kt; models differ by 7 kt; wind chop 4.2 ft; waves 6.8 ft; period down to 7 s
 
 Wrote /home/runner/work/go-score/go-score/site/index.html
 push sent (200)
