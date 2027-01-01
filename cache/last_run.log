@@ -58,31 +58,31 @@ ok   Lifeguard surf reports
 FAIL Hawaii Mesonet (windward stations): network error: <urlopen error _ssl.c:994: The handshake operation timed out>
 ...  Penguin Bank check
 ...  Surf check (No Can Tells, Manana)
-  surf Thu Dec 31  nct: no  manana: maybe
   surf Fri Jan 1  nct: no  manana: maybe
   surf Sat Jan 2  nct: no  manana: look
-  surf Sun Jan 3  nct: no  manana: maybe
+  surf Sun Jan 3  nct: no  manana: look
   surf Mon Jan 4  nct: no  manana: no
   surf Tue Jan 5  nct: no  manana: no
-  surf Wed Jan 6  nct: no  manana: maybe
+  surf Wed Jan 6  nct: no  manana: no
+  surf Thu Jan 7  nct: no  manana: maybe
 
 Day-by-day (trip window 6:00-14:00 HST):
-  Thu Dec 31  0.0  Stay home East to MM & T       wind 26–28 mph, waves 12.0–12.6 ft @ 16–18 s
-  Fri Jan 1   0.0  Stay home East to MM & T       wind 24–25 mph, waves 10.3–11.0 ft @ 14 s
-  Sat Jan 2   0.0  Stay home East to MM & T       wind 23–25 mph, waves 8.7–9.2 ft @ 12 s
-  Sun Jan 3   0.0  Stay home East to MM & T       wind 18–20 mph, waves 9.7–10.2 ft @ 15–16 s
-  Mon Jan 4   0.9  Stay home North toward Kahuku  wind 5–8 mph, waves 8.4–9.2 ft @ 14 s  [Wind from the SE – windward side in the lee]
-  Tue Jan 5   9.1  Epic      North toward Kahuku  wind 3–4 mph, waves 7.1–7.3 ft @ 13 s  [Wind from the WNW – windward side in the lee]
-  Wed Jan 6   7.5  Good      North toward Kahuku  wind 6–8 mph, waves 7.3–10.5 ft @ 16–18 s
+  Fri Jan 1   0.0  Stay home East to MM & T       wind 24–26 mph, waves 10.5–11.6 ft @ 14 s
+  Sat Jan 2   0.0  Stay home East to MM & T       wind 22–25 mph, waves 8.8–9.3 ft @ 12 s
+  Sun Jan 3   0.0  Stay home East to MM & T       wind 16–21 mph, waves 9.6–10.0 ft @ 15–17 s
+  Mon Jan 4   7.1  Marginal  North toward Kahuku  wind 4–7 mph, waves 7.7–8.6 ft @ 14 s
+  Tue Jan 5   9.2  Epic      East to MM & T       wind 4–5 mph, waves 6.9–7.4 ft @ 13–20 s  [Wind from the S – windward side in the lee]
+  Wed Jan 6   6.1  Marginal  North toward Kahuku  wind 3–7 mph, waves 10.6–11.8 ft @ 17 s
+  Thu Jan 7   4.5  Stay home North toward Kahuku  wind 6–10 mph, waves 10.0–16.7 ft @ 16–17 s
 
 Penguin Bank check:
-  Thu Dec 31  no: wind 25 kt at Kaiwi mid-channel 2 PM; channel average 19.2 kt; models differ by 5 kt; wind chop 7.7 ft; waves 10.2 ft; period down to 7 s; NWS Kaiwi 25 kt; Small Craft Advisory
-  Fri Jan 1  no: wind 22 kt at Kaiwi mid-channel 2 PM; channel average 16.6 kt; models differ by 7 kt; wind chop 6.9 ft; waves 9.0 ft; period down to 7 s; NWS Kaiwi 20 kt; Small Craft Advisory
-  Sat Jan 2  no: wind 19 kt at Kaiwi mid-channel 10 AM; channel average 14.7 kt; models differ by 8 kt; wind chop 5.9 ft; waves 7.9 ft; period down to 7 s; NWS Kaiwi 20 kt
-  Sun Jan 3  no: wind 14 kt at Kaiwi mid-channel 5 AM; channel average 10.0 kt; models differ by 8 kt; wind chop 4.3 ft; waves 6.7 ft; period down to 7 s; NWS Kaiwi 20 kt
-  Mon Jan 4  no: period down to 9 s
+  Fri Jan 1  no: wind 22 kt at Kaiwi mid-channel 12 PM; channel average 17.0 kt; models differ by 5 kt; wind chop 6.9 ft; waves 9.1 ft; period down to 7 s; NWS Kaiwi 25 kt; Small Craft Advisory
+  Sat Jan 2  no: wind 20 kt at Kaiwi mid-channel 5 AM; channel average 15.6 kt; models differ by 7 kt; wind chop 6.5 ft; waves 8.3 ft; period down to 7 s; NWS Kaiwi 20 kt
+  Sun Jan 3  no: wind 16 kt at Kaiwi mid-channel 6 AM; channel average 11.1 kt; models differ by 5 kt; wind chop 4.4 ft; waves 6.7 ft; period down to 7 s; NWS Kaiwi 20 kt
+  Mon Jan 4  WINDOW (1st run)
   Tue Jan 5  WINDOW (1st run)
-  Wed Jan 6  no: models differ by 8 kt
+  Wed Jan 6  no: wind 11 kt at Kaiwi mid-channel 2 PM; models differ by 6 kt
+  Thu Jan 7  no: waves 8.2 ft
 
 Wrote /home/runner/work/go-score/go-score/site/index.html
 push sent (200)
