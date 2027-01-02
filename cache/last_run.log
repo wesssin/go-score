@@ -7,33 +7,42 @@ ok   NOAA GFS-Wave via Open-Meteo (backup for PacIOOS WW3)
 ...  NWS wind forecast @ Bay mouth
 ok   NWS wind forecast @ Bay mouth
 ...  WW3 waves + chop @ Bay mouth
-ok   WW3 waves + chop @ Bay mouth
+FAIL WW3 waves + chop @ Bay mouth: HTTP 404 Error {     code=404;     message="Not Found: Currently unknown datasetID=ww3_hawaii"; } 
+     using saved WW3 waves + chop from 3 h ago
 ...  SWAN waves @ Bay mouth
-ok   SWAN waves @ Bay mouth
+FAIL SWAN waves @ Bay mouth: HTTP 404 Error {     code=404;     message="Not Found: Currently unknown datasetID=swan_oahu"; } 
+     using saved SWAN waves from 3 h ago
 ...  NWS wind forecast @ U FAD
 ok   NWS wind forecast @ U FAD
 ...  WW3 waves + chop @ U FAD
-ok   WW3 waves + chop @ U FAD
+FAIL WW3 waves + chop @ U FAD: HTTP 404 Error {     code=404;     message="Not Found: Currently unknown datasetID=ww3_hawaii"; } 
+     using saved WW3 waves + chop from 3 h ago
 ...  SWAN waves @ U FAD
-ok   SWAN waves @ U FAD
+FAIL SWAN waves @ U FAD: HTTP 404 Error {     code=404;     message="Not Found: Currently unknown datasetID=swan_oahu"; } 
+     using saved SWAN waves from 3 h ago
 ...  NWS wind forecast @ MM FAD
 ok   NWS wind forecast @ MM FAD
 ...  WW3 waves + chop @ MM FAD
-ok   WW3 waves + chop @ MM FAD
+FAIL WW3 waves + chop @ MM FAD: HTTP 404 Error {     code=404;     message="Not Found: Currently unknown datasetID=ww3_hawaii"; } 
+     using saved WW3 waves + chop from 3 h ago
 ...  NWS wind forecast @ T FAD
 ok   NWS wind forecast @ T FAD
 ...  WW3 waves + chop @ T FAD
-ok   WW3 waves + chop @ T FAD
+FAIL WW3 waves + chop @ T FAD: HTTP 404 Error {     code=404;     message="Not Found: Currently unknown datasetID=ww3_hawaii"; } 
+     using saved WW3 waves + chop from 3 h ago
 ...  NWS wind forecast @ LL FAD
 ok   NWS wind forecast @ LL FAD
 ...  WW3 waves + chop @ LL FAD
-ok   WW3 waves + chop @ LL FAD
+FAIL WW3 waves + chop @ LL FAD: HTTP 404 Error {     code=404;     message="Not Found: Currently unknown datasetID=ww3_hawaii"; } 
+     using saved WW3 waves + chop from 3 h ago
 ...  SWAN waves @ LL FAD
-ok   SWAN waves @ LL FAD
+FAIL SWAN waves @ LL FAD: HTTP 404 Error {     code=404;     message="Not Found: Currently unknown datasetID=swan_oahu"; } 
+     using saved SWAN waves from 3 h ago
 ...  NWS wind forecast @ X FAD
 ok   NWS wind forecast @ X FAD
 ...  WW3 waves + chop @ X FAD
-ok   WW3 waves + chop @ X FAD
+FAIL WW3 waves + chop @ X FAD: HTTP 404 Error {     code=404;     message="Not Found: Currently unknown datasetID=ww3_hawaii"; } 
+     using saved WW3 waves + chop from 3 h ago
 ...  NWS Oahu Windward Waters forecast
 ok   NWS Oahu Windward Waters forecast
 ...  buoy 51202 Mokapu (your buoy)
@@ -58,31 +67,31 @@ ok   Lifeguard surf reports
 FAIL Hawaii Mesonet (windward stations): network error: <urlopen error _ssl.c:994: The handshake operation timed out>
 ...  Penguin Bank check
 ...  Surf check (No Can Tells, Manana)
-  surf Fri Jan 1  nct: no  manana: maybe
-  surf Sat Jan 2  nct: no  manana: look
-  surf Sun Jan 3  nct: no  manana: look
-  surf Mon Jan 4  nct: no  manana: no
+  surf Sat Jan 2  nct: no  manana: no
+  surf Sun Jan 3  nct: no  manana: no
+  surf Mon Jan 4  nct: look  manana: maybe
   surf Tue Jan 5  nct: no  manana: no
-  surf Wed Jan 6  nct: no  manana: no
+  surf Wed Jan 6  nct: no  manana: maybe
   surf Thu Jan 7  nct: no  manana: maybe
+  surf Fri Jan 8  nct: no  manana: maybe
 
 Day-by-day (trip window 6:00-14:00 HST):
-  Fri Jan 1   0.0  Stay home East to MM & T       wind 24–26 mph, waves 10.5–11.6 ft @ 14 s
-  Sat Jan 2   0.0  Stay home East to MM & T       wind 22–25 mph, waves 8.8–9.3 ft @ 12 s
-  Sun Jan 3   0.0  Stay home East to MM & T       wind 16–21 mph, waves 9.6–10.0 ft @ 15–17 s
-  Mon Jan 4   7.1  Marginal  North toward Kahuku  wind 4–7 mph, waves 7.7–8.6 ft @ 14 s
-  Tue Jan 5   9.2  Epic      East to MM & T       wind 4–5 mph, waves 6.9–7.4 ft @ 13–20 s  [Wind from the S – windward side in the lee]
-  Wed Jan 6   6.1  Marginal  North toward Kahuku  wind 3–7 mph, waves 10.6–11.8 ft @ 17 s
-  Thu Jan 7   4.5  Stay home North toward Kahuku  wind 6–10 mph, waves 10.0–16.7 ft @ 16–17 s
+  Sat Jan 2   0.0  Stay home East to MM & T       wind 21–24 mph, waves 8.5–9.1 ft @ 12 s
+  Sun Jan 3   0.0  Stay home East to MM & T       wind 16–20 mph, waves 9.1–9.6 ft @ 15–16 s
+  Mon Jan 4   5.5  Marginal  North to X           wind 5–8 mph, waves 7.8–8.6 ft @ 14 s
+  Tue Jan 5   9.3  Epic      East to MM & T       wind 3–4 mph, waves 6.7–7.2 ft @ 13–20 s  [Wind from the SSE – windward side in the lee]
+  Wed Jan 6   6.5  Marginal  North toward Kahuku  wind 3–5 mph, waves 10.5–11.5 ft @ 17–19 s
+  Thu Jan 7   3.8  Stay home North toward Kahuku  wind 5–6 mph, waves 15.6–17.1 ft @ 17 s
+  Fri Jan 8   0.0  Stay home East to MM & T       wind 17–19 mph, waves 10.2–12.0 ft @ 14–16 s
 
 Penguin Bank check:
-  Fri Jan 1  no: wind 22 kt at Kaiwi mid-channel 12 PM; channel average 17.0 kt; models differ by 5 kt; wind chop 6.9 ft; waves 9.1 ft; period down to 7 s; NWS Kaiwi 25 kt; Small Craft Advisory
-  Sat Jan 2  no: wind 20 kt at Kaiwi mid-channel 5 AM; channel average 15.6 kt; models differ by 7 kt; wind chop 6.5 ft; waves 8.3 ft; period down to 7 s; NWS Kaiwi 20 kt
-  Sun Jan 3  no: wind 16 kt at Kaiwi mid-channel 6 AM; channel average 11.1 kt; models differ by 5 kt; wind chop 4.4 ft; waves 6.7 ft; period down to 7 s; NWS Kaiwi 20 kt
+  Sat Jan 2  no: wind 20 kt at Kaiwi mid-channel 8 AM; channel average 16.1 kt; models differ by 7 kt; wind chop 6.1 ft; waves 7.9 ft; period down to 6 s; NWS Kaiwi 20 kt
+  Sun Jan 3  no: wind 17 kt at Kaiwi mid-channel 5 AM; channel average 11.7 kt; models differ by 7 kt; wind chop 3.7 ft; waves 6.3 ft; period down to 7 s; NWS Kaiwi 15 kt
   Mon Jan 4  WINDOW (1st run)
   Tue Jan 5  WINDOW (1st run)
-  Wed Jan 6  no: wind 11 kt at Kaiwi mid-channel 2 PM; models differ by 6 kt
-  Thu Jan 7  no: waves 8.2 ft
+  Wed Jan 6  no: models differ by 6 kt
+  Thu Jan 7  no: wind 12 kt at Kaiwi mid-channel 2 PM; waves 8.3 ft
+  Fri Jan 8  no: wind 21 kt at Kaiwi mid-channel 2 PM; channel average 17.1 kt; wind chop 4.1 ft; waves 7.2 ft; period down to 7 s
 
 Wrote /home/runner/work/go-score/go-score/site/index.html
 push sent (200)
